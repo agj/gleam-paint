@@ -134,10 +134,11 @@ export function mouse_pos(ctx, event) {
 // if check_pressed is false, the function will return true if the button was released
 export function check_mouse_button(
   event,
-  previous_event,
+  previous_event_result,
   button_index,
   check_pressed,
 ) {
+  let previous_event = previous_event_result?.[0];
   let previous_buttons = previous_event?.buttons ?? 0;
   let current_buttons = event.buttons;
 
